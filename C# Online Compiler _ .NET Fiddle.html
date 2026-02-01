@@ -1,0 +1,1580 @@
+<!DOCTYPE html>
+<!-- saved from url=(0025)https://dotnetfiddle.net/ -->
+<html style="font-size: 100%;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+		<!--[if IE]><link rel="shortcut icon" href="/favicon.ico"><![endif]-->
+		<meta name="msapplication-TileImage" content="/content/images/logo.png">
+		<link rel="icon" href="https://dotnetfiddle.net/content/images/icon_24.png">
+		
+		<title>C# Online Compiler | .NET Fiddle</title>
+		
+	<link href="./C# Online Compiler _ .NET Fiddle_files/font-awesome.min.css" rel="stylesheet">
+	
+		<link rel="canonical" href="https://dotnetfiddle.net/CsConsCore">
+		<link rel="alternate" href="https://dotnetfiddle.net/Mobile?id=CsConsCore">
+
+
+		<meta name="keywords" content=".NET, DotNet, C#, VB.NET, F#, CSharp, VbNet, FSharp, SandBox, Visual Studio, Fiddle, Code Snippet">
+		<meta name="description" content="Test your C# code online with .NET Fiddle code editor.">
+		<meta name="viewport" content="width=device-width,maximum-scale=1,initial-scale=1,user-scalable=0">
+		
+	<link href="./C# Online Compiler _ .NET Fiddle_files/bootstrap.min.css" rel="stylesheet">
+
+	<link href="./C# Online Compiler _ .NET Fiddle_files/desktop" rel="stylesheet">
+
+
+	<style type="text/css">
+		.ui-menu {
+			display: inline-block;
+			position: absolute;
+			top: 360px;
+			left: 15px;
+			max-width: 350px;
+			z-index: 1000;
+		}
+
+		.tab-content {
+			padding-top: 40px;
+		}
+
+		.container {
+			padding-top: 15px;
+		}
+
+		.vcenter {
+			display: inline-block;
+			vertical-align: middle;
+			float: none;
+			margin-right: -4px;
+		}
+
+		.vtop {
+			display: inline-block;
+			vertical-align: top;
+			/*margin-top: 20px;*/
+			float: none;
+			margin-right: -4px;
+		}
+
+        #login-modal .modal-body > a {
+            font-size: 17px;
+            color: #333;
+            width: 100%;
+            display: block;
+            text-align: center;
+            border: 1px solid #efefef;
+            border-radius: 10px;
+            padding: 5px;
+            background: #f7f7f7;
+            margin-bottom: 5px
+        }
+		
+        #login-modal .modal-body > a:hover {
+            color: #0077CF;
+            transition: .3s
+        }
+
+        .welly {
+            background-color: #f7f7f7;
+            border-radius: 10px;
+            border: 1px solid #efefef;
+            margin-top: 5px;
+            padding: 9px
+        }
+
+        .access-type-container button {
+            text-align: left;
+        }
+        .share-link {
+            margin-top: 6px;
+            margin-bottom: 10px;
+        }
+        .share-widget-output {
+            margin-top: 6px;
+        }
+
+		.brand-logo {
+			margin: 0;
+			margin-top: 1px;
+		}
+
+	</style>
+	
+	
+	<link href="./C# Online Compiler _ .NET Fiddle_files/codemirrorcss" rel="stylesheet">
+
+	
+	<link href="./C# Online Compiler _ .NET Fiddle_files/csharpcolors.css" rel="stylesheet">
+
+
+	
+
+
+	</head>
+<body style="visibility: visible;">
+	<div class="container">
+		
+
+
+
+
+		<div class="modal fade" id="login-modal" tabindex="-1" role="dialog" aria-labelledby="login-modal-label" aria-hidden="true">
+			<div class="modal-dialog" style="width: 400px;">
+				<div class="modal-content">
+					<div class="modal-header">
+						<button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+						<h4 class="modal-title" id="login-modal-label">Log in</h4>
+					</div>
+					<div class="modal-body">
+						<span class="danger" id="login-message"></span>
+						<a href="https://dotnetfiddle.net/Account/LogIn?loginType=3" class="remote-login" data-type="3" rel="nofollow">
+	<i class="fa fa-twitter"></i>
+	Twitter
+</a>
+<a href="https://dotnetfiddle.net/Account/LogIn?loginType=2" class="remote-login" data-type="2" rel="nofollow">
+	<i class="fa fa-envelope-o"></i>
+	Gmail
+</a>
+<a href="https://dotnetfiddle.net/Account/LogIn?loginType=1" class="remote-login" data-type="1" rel="nofollow">
+	<i class="fa fa-facebook-square"></i>
+	Facebook
+</a>
+<br>
+<div class="welly">
+	<span style="font-size: 17px; width:100%;text-align: center;display: inline-block;">
+		<i class="dnf-icon"> </i><a href="https://dotnetfiddle.net/" target="_blank">.NET Fiddle</a> and <i class="dna-icon"> </i><a href="https://dotnetcademy.net/" target="_blank">.NET Academy</a><br> shared account
+	</span>
+<form action="https://dotnetfiddle.net/Account/LocalLogin" data-ajax="true" data-ajax-begin="loginRequest" data-ajax-method="POST" data-ajax-success="loginResponse" id="form0" method="post" novalidate="novalidate">		<div class="form-group">
+			<input class="form-control" data-val="true" data-val-email="Invalid email format." data-val-required="The Email field is required." id="Email" name="Email" placeholder="Email" type="text" value="">
+			<span class="field-validation-valid" data-valmsg-for="Email" data-valmsg-replace="true"></span>
+		</div>
+		<div class="form-group">
+			<input class="form-control" data-val="true" data-val-required="The Password field is required." id="Password" name="Password" placeholder="Password" type="password">
+			<span class="field-validation-valid" data-valmsg-for="Password" data-valmsg-replace="true"></span>
+		</div>
+		<div class="row form-group" style="padding-top: 0;">
+			<div class="col-lg-7 col-md-7 col-sm-7 col-xs-7">
+				<div class="checkbox">
+					<label>
+						<input data-val="true" data-val-required="The Remember me field is required." id="RememberMe" name="RememberMe" type="checkbox" value="true"><input name="RememberMe" type="hidden" value="false"> Remember me
+						<span class="field-validation-valid" data-valmsg-for="RememberMe" data-valmsg-replace="true"></span>
+					</label>
+				</div>
+			</div>
+			<div class="col-lg-5 col-md-5 col-sm-5 col-xs-5 text-right">
+				<button type="submit" class="btn btn-default" data-loading-text="Logging in...">Log in</button>
+			</div>
+		</div>
+</form></div>
+
+						<div class="row text-center">
+							<a href="https://dotnetfiddle.net/SignUp">Sign up</a>&nbsp;or&nbsp;<a href="https://dotnetfiddle.net/PasswordReset" rel="nofollow">Reset password</a>	
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+<div class="navbar navbar-default navbar-fixed-top" id="top-navbar">
+	<div class="navbar-left-container hidden-xs hidden-sm hidden-md">
+		<h1 class="brand-logo"><a href="https://dotnetfiddle.net/" class="logo navbar-brand"><img src="./C# Online Compiler _ .NET Fiddle_files/logo.png" alt=".NET Fiddle"></a></h1>
+	</div>
+	<div class="navbar-center-container">
+				<div class="btn-group navbar-btn">
+					<a class="btn btn-default" href="https://dotnetfiddle.net/">
+						<span class="glyphicon glyphicon-chevron-left"></span> Back To Editor
+					</a>
+				</div>
+
+	<div class="navbar-center-container">
+		<div class="btn-group navbar-btn">
+			<button class="btn btn-default" id="new-button" type="button">
+					<span class="glyphicon glyphicon-file"></span> New
+				</button>
+				<button class="btn btn-default" id="save-button" data-loading-text="Saving..." type="button">
+					<span class="glyphicon glyphicon-floppy-disk"></span> Save
+				</button>
+				<button class="btn btn-default" id="fork-button" data-loading-text="Forking..." type="button" style="display: none;">
+					<span class="glyphicon glyphicon-random"></span> Fork
+				</button>
+			</div>&nbsp;&nbsp;&nbsp;&nbsp;
+			<div class="btn-group navbar-btn">
+				<button class="btn btn-default" id="run-button" type="button">
+					<span class="glyphicon glyphicon-play"></span> Run
+				</button>
+			</div>&nbsp;&nbsp;&nbsp;&nbsp;
+			<div class="btn-group navbar-btn">
+				<button class="btn btn-default" id="Share" type="button">
+					<span class="glyphicon glyphicon-share"></span> Share
+				</button>
+				<button class="btn btn-default" type="button" onclick="collaboration.init(); TogetherJS(this); return false;" value="Collaborate" id="togetherjs">
+					<span class="glyphicon glyphicon-user"></span> Collaborate
+				</button>
+			</div>&nbsp;&nbsp;&nbsp;&nbsp;
+			<div class="btn-group navbar-btn btn-tidyup">
+				<a href="https://dotnetfiddle.net/#" class="btn btn-default" id="tidyup-button">
+					<span class="glyphicon glyphicon-check"></span> Tidy Up
+				</a>
+				<button class="btn btn-default dropdown-toggle" data-toggle="dropdown" id="tidyup-extra">
+					 <span class="caret"></span>
+				</button>
+				<ul id="tidyup-menu" class="dropdown-menu">
+					<li><a href="https://dotnetfiddle.net/#" id="convert-button" target="_blank" class="show" style="display: block;"><span class="glyphicon glyphicon-refresh"></span> Convert To VB.NET</a></li>
+					<li><a href="https://dotnetfiddle.net/#" id="viewil-button" class="show"><span class="glyphicon glyphicon-flash"></span> View IL</a></li>
+				</ul>
+			</div>&nbsp;&nbsp;&nbsp;&nbsp;
+		<div class="btn-group navbar-btn">
+			<a class="btn btn-default" type="button" href="https://dotnetfiddle.net/GettingStarted/">
+				<span class="glyphicon glyphicon glyphicon-book"></span> Getting Started
+			</a>
+		</div>
+		<div class="btn-group navbar-btn">
+			<a class="btn btn-default" type="button" href="https://dotnetfiddle.net/Search">
+				<span class="glyphicon glyphicon glyphicon-search"></span>
+			</a>
+		</div>
+        </div>
+	</div>
+	<div class="navbar-right-container navbar-right">
+		<div class="btn-group navbar-btn user-info">
+				
+					
+	<a class="user-name" id="login-button" href="https://dotnetfiddle.net/#">
+		Log in</a>
+	<a class="user-name" id="signup-button" href="https://dotnetfiddle.net/SignUp">
+		Sign up
+	</a>
+
+				
+		</div>
+		<span class="navbar-name-separator">&nbsp;&nbsp;&nbsp;&nbsp;</span>
+		<div class="btn-group navbar-btn">
+			
+				<button class="btn btn-default dropdown-toggle" data-toggle="dropdown">
+					<span class="glyphicon glyphicon-align-justify"></span>
+				</button>
+			<ul class="dropdown-menu academy-dropdown-menu">
+
+					<li><a href="https://dotnetfiddle.net/about" id="about-btn" data-href="/Home/GetAboutCode">About</a></li>
+					<li><a href="https://twitter.com/dotnetfiddle" id="twitter-btn" target="_blank">Twitter</a></li>
+					<li><a href="https://dotnetcademy.net/" id="academy-btn" target="_blank">.NET Academy</a></li>
+					<li><a href="https://chrome.google.com/webstore/detail/net-fiddle/ohjcieidjalbkdciooknjhkfemfajpjc" id="chrome-ext-btn" target="_blank">Chrome Ext</a></li>
+					<li><a href="javascript:void(0);" id="support-btn" onclick=" showClassicWidget() ">Support</a></li>
+					<li><a href="https://dotnetfiddle.net/Roadmap">Roadmap</a></li>
+					<li><a href="https://dotnetfiddle.net/Terms">Terms</a></li>
+					<li><a href="https://dotnetfiddle.net/PrivacyPolicy">Privacy Policy</a></li>
+					<li><a href="https://dotnetfiddle.net/contact">Contact Us</a></li>
+
+			</ul>
+			
+		</div>
+	</div>
+</div>
+<div class="main docked">
+	<div class="container">
+    
+		
+
+
+
+
+
+
+
+<form action="https://dotnetfiddle.net/" id="CodeForm" method="post" onsubmit="return false;" novalidate="novalidate"><div id="share-dialog" class="sub-dialog">
+	<span><b>Share Link</b></span><br>
+	<input class="share-input share-link" id="ShareLink" name="ShareLink" onclick="this.select()" readonly="readonly" type="text" value="">
+	
+	<span class="clipboard-status">Copied to clipboard</span>
+	<a href="javascript:copyToClipboard(&#39;#ShareLink&#39;);" class="copy-clipboard" title="Copy to Clipboard"></a>
+	<a href="javascript:void(0);" class="email-share" id="email-share" title="Send to Email"></a>
+	<a href="https://dotnetfiddle.net/#" class="twitter-share" title="Share to Twitter"></a>
+	<a href="https://dotnetfiddle.net/#" class="facebook-share" title="Share to Facebook"></a>
+	<div id="email-form">
+		<input class="share-input" data-val="true" data-val-email="*" data-val-required="*" id="email" name="email" placeholder="to email address" type="text" value="">
+		<input type="button" class="btn" style="font-size: 11px; padding: 4px 10px;" value="Send" id="email-send-btn">
+		<span id="email-status"></span>
+	</div>
+	<div style="position: relative;">
+		<span><b>Embed on Your Page</b></span><br>
+		<span class="clipboard-status-widget">Copied to clipboard</span>
+		<input class="share-input share-widget-output" id="EmbedLink" name="EmbedLink" onclick="this.select()" readonly="readonly" type="text" value="">
+		
+		<a href="javascript:copyToClipboard(&#39;#EmbedLink&#39;);" class="copy-clipboard" title="Copy to Clipboard"></a>
+		<button id="widget-preview" type="button" class="btn" style="padding: 4px 10px; position: absolute; top: 20px; left: 268px;">Preview</button>
+
+	</div>
+	<div>
+		<a href="https://dotnetfiddle.net/#" class="advanced-widgetbuilder" id="widget-builder" style="color: #428bca;margin-top: 10px; font-size: 11px;">Advanced Widget Builder</a>
+	</div>
+	<div class="loading-layer">
+		<img src="./C# Online Compiler _ .NET Fiddle_files/ajax-loader.gif">
+	</div>
+</div>
+	 <!-- Console -->
+    <input type="hidden" id="OriginalConsole" value="using System;
+					
+public class Program
+{
+	public static void Main()
+	{
+		Console.WriteLine(&quot;Hello World&quot;);
+	}
+}">
+	<!-- Script -->	
+    <input type="hidden" id="OriginalScript" value="">
+    <!-- Mvc -->
+    <input type="hidden" id="OriginalModel">
+    <input type="hidden" id="OriginalView">
+    <input type="hidden" id="OriginalController">
+<input id="OriginalFiddleId" name="OriginalFiddleId" type="hidden" value="CsConsCore"><input id="OriginalNuGetPackageVersionIds" name="OriginalNuGetPackageVersionIds" type="hidden" value=""><input data-val="true" data-val-number="The field TimeOffset must be a number." data-val-required="The TimeOffset field is required." id="timezone" name="TimeOffset" type="hidden" value="-5">    <input id="NuGetPackageVersionIds" type="hidden" value="">
+	<div class="main docked">
+		
+		<div id="ukraine" class="container-banner container-banner-ukraine">
+			<div class="text">We Stand with Ukraine</div>
+		</div>
+		<div class="expander"><span class="glyphicon glyphicon-chevron-right"></span></div>
+		<div class="sidebar unselectable">
+	<div class="sidebar-block">
+		<button class="btn btn-default btn-xs btn-sidebar-toggle" type="button">
+			<span class="glyphicon glyphicon-chevron-left"></span>
+		</button>
+		<button class="btn btn-default btn-xs btn-sidebar-pin" type="button">
+			<span class="glyphicon glyphicon-pushpin"></span>
+		</button>
+		<div class="text-center"><strong>Options</strong></div>
+	</div>
+	<div class="sidebar-block">
+		<span><strong><label for="Language">Language</label>:</strong></span>
+		
+		
+		<select class="sidebar-select form-control input-sm togetherjs" data-val="true" data-val-required="The Language field is required." id="Language" name="Language"><option value="CSharp" selected="selected">C#</option>
+<option value="VbNet">VB.NET</option>
+<option value="FSharp">F#</option>
+</select>
+		
+		
+	</div>
+	<div class="sidebar-block">
+		<span><strong><label for="ProjectType">Project Type</label>:</strong></span>
+		
+		
+		<select class="sidebar-select form-control input-sm togetherjs" data-val="true" data-val-required="The Project Type field is required." id="ProjectType" name="ProjectType"><option value="Console" selected="selected">Console</option>
+<option value="Script">Script</option>
+<option value="Mvc" style="display: none;">MVC</option>
+</select>
+		
+		
+	</div>
+	
+	<div class="sidebar-block">
+		<span><strong><label for="Compiler">Compiler</label>:</strong></span>
+		
+		<select class="sidebar-select form-control input-sm togetherjs" data-val="true" data-val-required="The Compiler field is required." id="Compiler" name="Compiler"><option value="Net45">.NET 4.7.2</option>
+<option value="Roslyn">Roslyn 4.8</option>
+<option value="NetLatest" selected="selected">Latest (.NET 10)</option>
+<option value="NetCore31">.NET Core 3.1</option>
+<option value="Net5">.NET 5</option>
+<option value="Net6">.NET 6</option>
+<option value="Net7">.NET 7</option>
+<option value="Net8">.NET 8</option>
+<option value="Net9">.NET 9</option>
+<option value="Net10">.NET 10</option>
+</select>
+		
+	</div>
+	
+	
+	
+	<div class="sidebar-block">
+		<div class="nuget-packages-wrap">
+			<b>NuGet Packages: </b>
+			<div class="nuget-panel hide-link" style="position: relative;">
+				<ul class="nuget-packages"></ul>
+				<input type="search" class="new-package form-control input-sm" placeholder="Package name...">
+				<a href="javascript:void(0);" class="add-package">Add Another</a>
+				<div style="display:none;" class="nuget-search-spinner"></div>
+			</div>
+		</div>
+	</div>
+	
+	<div class="sidebar-block autorun">
+		<span><strong>Auto Run:</strong></span>
+		<br>
+		<label><input id="IsAutoRun_Yes" name="IsAutoRun" type="radio" value="True">&nbsp;Yes</label>
+		<label><input id="IsAutoRun_No" name="IsAutoRun" type="radio" checked="checked" value="False">&nbsp;No</label>
+	</div>
+
+	<div class="sidebar-block ad">
+		<script type="text/javascript" async="" src="./C# Online Compiler _ .NET Fiddle_files/js"></script><script async="" type="text/javascript" src="./C# Online Compiler _ .NET Fiddle_files/carbon.js.descarga" id="_carbonads_js"></script><div id="carbonads"><span>
+<style>#carbonads .carbon-text{padding:8px 10px;display:block;line-height:1.4;font-size:12px}</style>
+<span class="carbon-wrap">
+	<a href="https://srv.carbonads.net/ads/click/x/GTND427NF6AIEK7NCAB4YKQUCYAIC277CKYILZ3JCASDLKJ7CWSI4KJKC67I62JNF6SIVK3EC67DV2QLCWBDC53EHEYI52J7F6SIKK3ECTNCYBZ52K" class="carbon-img" target="_blank" rel="noopener sponsored">
+		<img src="./C# Online Compiler _ .NET Fiddle_files/64e63095035089f02afdc995d66795a1fe78a4bd" alt="ads via Carbon" border="0" height="100" width="130" data-statview="https://srv.carbonads.net/ads/viewable/x/GTND427NF6AIEK7NCAB4YKQUCYAIC277CKYILZ3JCASDLKJ7CWSI4KJKC67I62JNF6SIVK3EC67DV2QLCWBDC53EHEYI52J7F6SIKK3ECTNFKBZH5REN6SDH?segment=placement:dotnetfiddlenet" style="max-width: 130px;">
+	</a>
+	<a href="https://srv.carbonads.net/ads/click/x/GTND427NF6AIEK7NCAB4YKQUCYAIC277CKYILZ3JCASDLKJ7CWSI4KJKC67I62JNF6SIVK3EC67DV2QLCWBDC53EHEYI52J7F6SIKK3ECTNCYBZ52K" class="carbon-text" target="_blank" rel="noopener sponsored">
+		Check out the latest remote job listings from the leading job board for designers, developers, and creative pros.
+	</a>
+</span>
+<a href="http://carbonads.net/?utm_source=dotnetfiddlenet&amp;utm_medium=ad_via_link&amp;utm_campaign=in_unit&amp;utm_term=carbon" class="carbon-poweredby" target="_blank" rel="noopener sponsored">ads via Carbon</a>
+</span></div>
+	</div>
+
+		<div class="sidebar-menu">
+			<ul>
+				<li><a href="https://dotnetcademy.net/" target="_blank">.NET Academy</a></li>
+				<li><a href="https://jobs.dotnetfiddle.net/" target="_blank" rel="nofollow">.NET Jobs</a></li>
+				<li><a href="javascript:void(0);" id="support-btn" onclick=" showClassicWidget() ">Support</a></li>
+				<li><a href="https://dotnetfiddle.net/Roadmap">Roadmap</a></li>
+				<li><a href="https://dotnetfiddle.net/Terms">Terms</a></li>
+				<li><a href="https://dotnetfiddle.net/contact">Contact us</a></li>
+			</ul>
+		</div>
+</div>
+		<div class="status-line">
+			<input id="fiddle-name" name="Name" type="hidden" value="">
+			<div class="name-container"><input type="text" placeholder="Enter name here..."></div>
+			<div class="access-type-container">
+				Access:
+				<div class="btn-group">
+					<button type="button" class="btn btn-default dropdown-toggle form-control" data-toggle="dropdown">
+						<span>Public</span>&nbsp;<span class="caret"></span>
+					</button>
+					<ul class="dropdown-menu" role="menu">
+							<li><a href="https://dotnetfiddle.net/#" data-value="Public">Public</a></li>
+							<li><a href="https://dotnetfiddle.net/#" data-value="OnlyWithLink">Only With Link</a></li>
+					</ul>
+				</div>
+				<input data-val="true" data-val-required="The Access type field is required." id="access-type" name="AccessType" type="hidden" value="Public">
+			</div>
+			
+		</div>
+		<div class="content">
+    <div class="layout-container" style="position: relative; height: 592px;">
+        <div class="pane" style="position: absolute; z-index: 1; top: 0px; height: 323px; width: 600px;">
+            <textarea id="Console" class="code-block">using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Linq;
+
+namespace SistemaAsientosParque
+{
+    // Clase que representa a un visitante
+    public class Visitante
+    {
+        public int Id { get; set; }
+        public string Nombre { get; set; }
+        public DateTime HoraLlegada { get; set; }
+        public int NumeroAsiento { get; set; }
+
+        public Visitante(int id, string nombre)
+        {
+            Id = id;
+            Nombre = nombre;
+            HoraLlegada = DateTime.Now;
+            NumeroAsiento = -1; // Sin asiento asignado
+        }
+
+        public override string ToString()
+        {
+            if (NumeroAsiento == -1)
+                return $"ID: {Id} | Nombre: {Nombre} | Hora: {HoraLlegada:HH:mm:ss} | Estado: En cola";
+            else
+                return $"ID: {Id} | Nombre: {Nombre} | Asiento: {NumeroAsiento} | Hora: {HoraLlegada:HH:mm:ss}";
+        }
+    }
+
+    // Clase que representa un asiento
+    public class Asiento
+    {
+        public int Numero { get; set; }
+        public bool EstaOcupado { get; set; }
+        public Visitante VisitanteAsignado { get; set; }
+
+        public Asiento(int numero)
+        {
+            Numero = numero;
+            EstaOcupado = false;
+            VisitanteAsignado = null;
+        }
+
+        public void AsignarVisitante(Visitante visitante)
+        {
+            EstaOcupado = true;
+            VisitanteAsignado = visitante;
+            visitante.NumeroAsiento = Numero;
+        }
+
+        public void Liberar()
+        {
+            EstaOcupado = false;
+            VisitanteAsignado = null;
+        }
+    }
+
+    // Clase principal que maneja la atracción
+    public class AtraccionParque
+    {
+        private const int CAPACIDAD_MAXIMA = 30;
+        private Queue&lt;Visitante&gt; colaEspera;
+        private List&lt;Asiento&gt; asientos;
+        private List&lt;Visitante&gt; historialVisitantes;
+        private int contadorVisitantes;
+
+        public AtraccionParque()
+        {
+            colaEspera = new Queue&lt;Visitante&gt;();
+            asientos = new List&lt;Asiento&gt;();
+            historialVisitantes = new List&lt;Visitante&gt;();
+            contadorVisitantes = 0;
+
+            // Inicializar los 30 asientos
+            for (int i = 1; i &lt;= CAPACIDAD_MAXIMA; i++)
+            {
+                asientos.Add(new Asiento(i));
+            }
+        }
+
+        // Agregar visitante a la cola
+        public void AgregarVisitante(string nombre)
+        {
+            contadorVisitantes++;
+            Visitante nuevoVisitante = new Visitante(contadorVisitantes, nombre);
+            colaEspera.Enqueue(nuevoVisitante);
+            Console.WriteLine($"\n✓ Visitante '{nombre}' agregado a la cola (ID: {contadorVisitantes})");
+        }
+
+        // Asignar asientos desde la cola
+        public void AsignarAsientos()
+        {
+            if (colaEspera.Count == 0)
+            {
+                Console.WriteLine("\n⚠ No hay visitantes en la cola de espera.");
+                return;
+            }
+
+            int asientosDisponibles = asientos.Count(a =&gt; !a.EstaOcupado);
+            if (asientosDisponibles == 0)
+            {
+                Console.WriteLine("\n⚠ Todos los asientos están ocupados. La atracción está llena.");
+                return;
+            }
+
+            Console.WriteLine("\n--- ASIGNANDO ASIENTOS ---");
+            int asignados = 0;
+
+            while (colaEspera.Count &gt; 0 &amp;&amp; asientosDisponibles &gt; 0)
+            {
+                Visitante visitante = colaEspera.Dequeue();
+                Asiento asientoLibre = asientos.FirstOrDefault(a =&gt; !a.EstaOcupado);
+
+                if (asientoLibre != null)
+                {
+                    asientoLibre.AsignarVisitante(visitante);
+                    historialVisitantes.Add(visitante);
+                    Console.WriteLine($"  → {visitante.Nombre} asignado al asiento {asientoLibre.Numero}");
+                    asignados++;
+                    asientosDisponibles--;
+                }
+            }
+
+            Console.WriteLine($"\n✓ Total asignados: {asignados}");
+            Console.WriteLine($"  Asientos ocupados: {CAPACIDAD_MAXIMA - asientosDisponibles}/{CAPACIDAD_MAXIMA}");
+            Console.WriteLine($"  Personas en cola: {colaEspera.Count}");
+
+            if (asientosDisponibles == 0)
+            {
+                Console.WriteLine("\n🎉 ¡ATRACCIÓN COMPLETA! Todos los asientos vendidos.");
+            }
+        }
+
+        // Liberar todos los asientos (reiniciar atracción)
+        public void LiberarAsientos()
+        {
+            foreach (var asiento in asientos)
+            {
+                asiento.Liberar();
+            }
+            Console.WriteLine("\n✓ Todos los asientos han sido liberados. Atracción lista para nuevo ciclo.");
+        }
+
+        // Mostrar cola de espera
+        public void MostrarColaEspera()
+        {
+            Console.WriteLine("\n╔════════════════════════════════════════════════════════════════╗");
+            Console.WriteLine("║              COLA DE ESPERA - ORDEN DE LLEGADA                 ║");
+            Console.WriteLine("╚════════════════════════════════════════════════════════════════╝");
+
+            if (colaEspera.Count == 0)
+            {
+                Console.WriteLine("  [VACÍA] No hay personas esperando.");
+            }
+            else
+            {
+                Console.WriteLine($"  Total en cola: {colaEspera.Count} personas\n");
+                int posicion = 1;
+                foreach (var visitante in colaEspera)
+                {
+                    Console.WriteLine($"  {posicion}. {visitante}");
+                    posicion++;
+                }
+            }
+        }
+
+        // Mostrar estado de asientos
+        public void MostrarEstadoAsientos()
+        {
+            Console.WriteLine("\n╔════════════════════════════════════════════════════════════════╗");
+            Console.WriteLine("║                   ESTADO DE ASIENTOS                           ║");
+            Console.WriteLine("╚════════════════════════════════════════════════════════════════╝");
+
+            int ocupados = asientos.Count(a =&gt; a.EstaOcupado);
+            int disponibles = CAPACIDAD_MAXIMA - ocupados;
+
+            Console.WriteLine($"  Ocupados: {ocupados}/{CAPACIDAD_MAXIMA} | Disponibles: {disponibles}");
+            Console.WriteLine("\n  Distribución:");
+
+            for (int i = 0; i &lt; asientos.Count; i += 10)
+            {
+                Console.Write("  ");
+                for (int j = i; j &lt; i + 10 &amp;&amp; j &lt; asientos.Count; j++)
+                {
+                    if (asientos[j].EstaOcupado)
+                        Console.Write("[■] ");
+                    else
+                        Console.Write("[□] ");
+                }
+                Console.WriteLine();
+            }
+
+            Console.WriteLine("\n  Leyenda: [■] Ocupado  [□] Disponible");
+        }
+
+        // Mostrar asientos ocupados con detalles
+        public void MostrarAsientosOcupados()
+        {
+            var ocupados = asientos.Where(a =&gt; a.EstaOcupado).ToList();
+
+            Console.WriteLine("\n╔════════════════════════════════════════════════════════════════╗");
+            Console.WriteLine("║              ASIENTOS OCUPADOS - DETALLES                      ║");
+            Console.WriteLine("╚════════════════════════════════════════════════════════════════╝");
+
+            if (ocupados.Count == 0)
+            {
+                Console.WriteLine("  [VACÍO] No hay asientos ocupados.");
+            }
+            else
+            {
+                Console.WriteLine($"  Total: {ocupados.Count} asientos ocupados\n");
+                foreach (var asiento in ocupados)
+                {
+                    Console.WriteLine($"  Asiento {asiento.Numero:D2}: {asiento.VisitanteAsignado.Nombre} (ID: {asiento.VisitanteAsignado.Id})");
+                }
+            }
+        }
+
+        // Mostrar historial completo
+        public void MostrarHistorial()
+        {
+            Console.WriteLine("\n╔════════════════════════════════════════════════════════════════╗");
+            Console.WriteLine("║              HISTORIAL DE VISITANTES                           ║");
+            Console.WriteLine("╚════════════════════════════════════════════════════════════════╝");
+
+            if (historialVisitantes.Count == 0)
+            {
+                Console.WriteLine("  [VACÍO] No hay historial registrado.");
+            }
+            else
+            {
+                Console.WriteLine($"  Total visitantes atendidos: {historialVisitantes.Count}\n");
+                foreach (var visitante in historialVisitantes)
+                {
+                    Console.WriteLine($"  {visitante}");
+                }
+            }
+        }
+
+        // Análisis de complejidad temporal
+        public void AnalizarComplejidadTemporal()
+        {
+            Console.WriteLine("\n╔════════════════════════════════════════════════════════════════╗");
+            Console.WriteLine("║          ANÁLISIS DE COMPLEJIDAD TEMPORAL                      ║");
+            Console.WriteLine("╚════════════════════════════════════════════════════════════════╝");
+
+            // Prueba de rendimiento: Agregar visitantes
+            Stopwatch sw = new Stopwatch();
+            Queue&lt;Visitante&gt; colaTemp = new Queue&lt;Visitante&gt;();
+
+            sw.Start();
+            for (int i = 1; i &lt;= 1000; i++)
+            {
+                colaTemp.Enqueue(new Visitante(i, $"Visitante_{i}"));
+            }
+            sw.Stop();
+
+            Console.WriteLine("\n  Operación: Enqueue (Agregar a la cola)");
+            Console.WriteLine($"  Elementos: 1000");
+            Console.WriteLine($"  Tiempo: {sw.ElapsedTicks} ticks ({sw.Elapsed.TotalMilliseconds:F4} ms)");
+            Console.WriteLine($"  Complejidad: O(1) por operación");
+
+            // Prueba de rendimiento: Remover visitantes
+            sw.Restart();
+            while (colaTemp.Count &gt; 0)
+            {
+                colaTemp.Dequeue();
+            }
+            sw.Stop();
+
+            Console.WriteLine("\n  Operación: Dequeue (Remover de la cola)");
+            Console.WriteLine($"  Elementos: 1000");
+            Console.WriteLine($"  Tiempo: {sw.ElapsedTicks} ticks ({sw.Elapsed.TotalMilliseconds:F4} ms)");
+            Console.WriteLine($"  Complejidad: O(1) por operación");
+
+            Console.WriteLine("\n  CONCLUSIÓN:");
+            Console.WriteLine("  ✓ La cola (Queue) mantiene complejidad O(1) constante");
+            Console.WriteLine("  ✓ Ideal para sistema FIFO (First In, First Out)");
+            Console.WriteLine("  ✓ Rendimiento óptimo incluso con muchos elementos");
+        }
+
+        public int ObtenerPersonasEnCola()
+        {
+            return colaEspera.Count;
+        }
+
+        public int ObtenerAsientosDisponibles()
+        {
+            return asientos.Count(a =&gt; !a.EstaOcupado);
+        }
+    }
+
+    // Programa principal
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.OutputEncoding = System.Text.Encoding.UTF8;
+            AtraccionParque atraccion = new AtraccionParque();
+            bool continuar = true;
+
+            MostrarBanner();
+
+            while (continuar)
+            {
+                MostrarMenu();
+                string opcion = Console.ReadLine();
+
+                switch (opcion)
+                {
+                    case "1":
+                        Console.Write("\n📝 Ingrese el nombre del visitante: ");
+                        string nombre = Console.ReadLine();
+                        if (!string.IsNullOrWhiteSpace(nombre))
+                        {
+                            atraccion.AgregarVisitante(nombre);
+                        }
+                        else
+                        {
+                            Console.WriteLine("⚠ Nombre inválido.");
+                        }
+                        break;
+
+                    case "2":
+                        atraccion.AsignarAsientos();
+                        break;
+
+                    case "3":
+                        atraccion.MostrarColaEspera();
+                        break;
+
+                    case "4":
+                        atraccion.MostrarEstadoAsientos();
+                        break;
+
+                    case "5":
+                        atraccion.MostrarAsientosOcupados();
+                        break;
+
+                    case "6":
+                        atraccion.MostrarHistorial();
+                        break;
+
+                    case "7":
+                        atraccion.LiberarAsientos();
+                        break;
+
+                    case "8":
+                        atraccion.AnalizarComplejidadTemporal();
+                        break;
+
+                    case "9":
+                        CargarDatosPrueba(atraccion);
+                        break;
+
+                    case "0":
+                        Console.WriteLine("\n👋 ¡Gracias por usar el sistema! Hasta pronto.");
+                        continuar = false;
+                        break;
+
+                    default:
+                        Console.WriteLine("\n⚠ Opción no válida. Intente nuevamente.");
+                        break;
+                }
+
+                if (continuar)
+                {
+                    Console.WriteLine("\n--- Presione cualquier tecla para continuar ---");
+                    Console.ReadKey();
+                    Console.Clear();
+                    MostrarBanner();
+                }
+            }
+        }
+
+        static void MostrarBanner()
+        {
+            Console.WriteLine("╔════════════════════════════════════════════════════════════════╗");
+            Console.WriteLine("║     SISTEMA DE ASIGNACIÓN DE ASIENTOS - PARQUE DIVERSIONES     ║");
+            Console.WriteLine("║              Estructura de Datos: Cola (Queue)                 ║");
+            Console.WriteLine("║                 Universidad Estatal Amazónica                  ║");
+            Console.WriteLine("╚════════════════════════════════════════════════════════════════╝\n");
+        }
+
+        static void MostrarMenu()
+        {
+            Console.WriteLine("\n┌─────────────────── MENÚ PRINCIPAL ───────────────────┐");
+            Console.WriteLine("│  1. Agregar visitante a la cola                      │");
+            Console.WriteLine("│  2. Asignar asientos (procesar cola)                 │");
+            Console.WriteLine("│  3. Ver cola de espera                               │");
+            Console.WriteLine("│  4. Ver estado de asientos                           │");
+            Console.WriteLine("│  5. Ver asientos ocupados (con detalles)             │");
+            Console.WriteLine("│  6. Ver historial de visitantes                      │");
+            Console.WriteLine("│  7. Liberar todos los asientos (reiniciar)           │");
+            Console.WriteLine("│  8. Análisis de complejidad temporal                 │");
+            Console.WriteLine("│  9. Cargar datos de prueba (demo)                    │");
+            Console.WriteLine("│  0. Salir                                            │");
+            Console.WriteLine("└──────────────────────────────────────────────────────┘");
+            Console.Write("\n➤ Seleccione una opción: ");
+        }
+
+        static void CargarDatosPrueba(AtraccionParque atraccion)
+        {
+            Console.WriteLine("\n⏳ Cargando datos de prueba...");
+            string[] nombres = {
+                "Juan Pérez", "María García", "Carlos López", "Ana Martínez",
+                "Luis Rodríguez", "Carmen Fernández", "José González",
+                "Isabel Sánchez", "Miguel Torres", "Laura Ramírez",
+                "Pedro Flores", "Sofía Castro", "Diego Morales", "Elena Ortiz",
+                "Javier Ruiz", "Patricia Jiménez", "Fernando Álvarez",
+                "Raquel Romero", "Alberto Navarro", "Cristina Gutiérrez"
+            };
+
+            foreach (var nombre in nombres)
+            {
+                atraccion.AgregarVisitante(nombre);
+                System.Threading.Thread.Sleep(50); // Simular tiempo de llegada
+            }
+
+            Console.WriteLine($"\n✓ {nombres.Length} visitantes agregados a la cola.");
+            Console.WriteLine("  Use la opción 2 para asignar asientos.");
+        }
+    }
+}</textarea>
+        <div class="pane-overlay"></div><div class="CodeMirror cm-s-" translate="no" style="width: 100%;"><div style="overflow: hidden; position: relative; width: 3px; height: 0px; top: 311px; left: 56.4375px;"><textarea autocorrect="off" autocapitalize="off" spellcheck="false" tabindex="0" style="position: absolute; bottom: -1em; padding: 0px; width: 1000px; height: 1em; min-height: 1em; outline: none;"></textarea></div><div class="CodeMirror-vscrollbar" tabindex="-1" cm-not-content="true" style="display: block; bottom: 15px;"><div style="min-width: 1px; height: 7147px;"></div></div><div class="CodeMirror-hscrollbar" tabindex="-1" cm-not-content="true" style="display: block; right: 15px; left: 46px;"><div style="height: 100%; min-height: 1px; width: 939px;"></div></div><div class="CodeMirror-scrollbar-filler" cm-not-content="true" style="display: block; height: 15px; width: 15px;"></div><div class="CodeMirror-gutter-filler" cm-not-content="true"></div><div class="CodeMirror-scroll" tabindex="-1"><div class="CodeMirror-sizer" style="margin-left: 46px; margin-bottom: -15px; border-right-width: 35px; min-height: 7147px; min-width: 939.463px; padding-right: 15px; padding-bottom: 15px;"><div style="position: relative; top: 6621.12px;"><div class="CodeMirror-lines" role="presentation"><div role="presentation" style="position: relative; outline: none;"><div class="CodeMirror-measure"><span><span>​</span>x</span><div class="CodeMirror-linenumber CodeMirror-gutter-elt"><div>427</div></div></div><div class="CodeMirror-measure"><pre class="CodeMirror-line" role="presentation"><span role="presentation" style="padding-right: 0.1px;">                    <span class="cm-variable">Console</span>.<span class="cm-variable">WriteLine</span>(<span class="cm-variable">$</span><span class="cm-string">"  Asiento {asiento.Numero:D2}: {asiento.VisitanteAsignado.Nombre} (ID: {asiento.VisitanteAsignado.Id})"</span>);</span></pre></div><div style="position: relative; z-index: 1;"></div><div class="CodeMirror-cursors" style=""><div class="CodeMirror-cursor" style="left: 10.4375px; top: 501.375px; height: 16.7125px;">&nbsp;</div></div><div class="CodeMirror-code" role="presentation" style=""><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">397</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">            <span class="cm-variable">Console</span>.<span class="cm-variable">WriteLine</span>(<span class="cm-string">"│  7. Liberar todos los asientos (reiniciar)           │"</span>);</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">398</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">            <span class="cm-variable">Console</span>.<span class="cm-variable">WriteLine</span>(<span class="cm-string">"│  8. Análisis de complejidad temporal                 │"</span>);</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">399</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">            <span class="cm-variable">Console</span>.<span class="cm-variable">WriteLine</span>(<span class="cm-string">"│  9. Cargar datos de prueba (demo)                    │"</span>);</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">400</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">            <span class="cm-variable">Console</span>.<span class="cm-variable">WriteLine</span>(<span class="cm-string">"│  0. Salir                                            │"</span>);</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">401</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">            <span class="cm-variable">Console</span>.<span class="cm-variable">WriteLine</span>(<span class="cm-string">"└──────────────────────────────────────────────────────┘"</span>);</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">402</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">            <span class="cm-variable">Console</span>.<span class="cm-variable">Write</span>(<span class="cm-string">"\n➤ Seleccione una opción: "</span>);</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">403</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        }</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">404</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">405</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-keyword">static</span> <span class="cm-keyword">void</span> <span class="cm-variable">CargarDatosPrueba</span>(<span class="cm-variable">AtraccionParque</span> <span class="cm-variable">atraccion</span>)</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">406</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        {</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">407</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">            <span class="cm-variable">Console</span>.<span class="cm-variable">WriteLine</span>(<span class="cm-string">"\n⏳ Cargando datos de prueba..."</span>);</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">408</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">            <span class="cm-type">string</span>[] <span class="cm-variable">nombres</span> <span class="cm-operator">=</span> {</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">409</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">                <span class="cm-string">"Juan Pérez"</span>, <span class="cm-string">"María García"</span>, <span class="cm-string">"Carlos López"</span>, <span class="cm-string">"Ana Martínez"</span>,</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">410</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">                <span class="cm-string">"Luis Rodríguez"</span>, <span class="cm-string">"Carmen Fernández"</span>, <span class="cm-string">"José González"</span>,</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">411</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">                <span class="cm-string">"Isabel Sánchez"</span>, <span class="cm-string">"Miguel Torres"</span>, <span class="cm-string">"Laura Ramírez"</span>,</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">412</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">                <span class="cm-string">"Pedro Flores"</span>, <span class="cm-string">"Sofía Castro"</span>, <span class="cm-string">"Diego Morales"</span>, <span class="cm-string">"Elena Ortiz"</span>,</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">413</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">                <span class="cm-string">"Javier Ruiz"</span>, <span class="cm-string">"Patricia Jiménez"</span>, <span class="cm-string">"Fernando Álvarez"</span>,</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">414</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">                <span class="cm-string">"Raquel Romero"</span>, <span class="cm-string">"Alberto Navarro"</span>, <span class="cm-string">"Cristina Gutiérrez"</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">415</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">            };</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">416</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">417</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">            <span class="cm-keyword">foreach</span> (<span class="cm-keyword">var</span> <span class="cm-def">nombre</span> <span class="cm-keyword">in</span> <span class="cm-variable">nombres</span>)</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">418</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">            {</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">419</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">                <span class="cm-variable">atraccion</span>.<span class="cm-variable">AgregarVisitante</span>(<span class="cm-variable">nombre</span>);</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">420</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">                <span class="cm-variable">System</span>.<span class="cm-variable">Threading</span>.<span class="cm-variable">Thread</span>.<span class="cm-variable">Sleep</span>(<span class="cm-number">50</span>); <span class="cm-comment">// Simular tiempo de llegada</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">421</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">            }</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">422</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">423</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">            <span class="cm-variable">Console</span>.<span class="cm-variable">WriteLine</span>(<span class="cm-variable">$</span><span class="cm-string">"\n✓ {nombres.Length} visitantes agregados a la cola."</span>);</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">424</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">            <span class="cm-variable">Console</span>.<span class="cm-variable">WriteLine</span>(<span class="cm-string">"  Use la opción 2 para asignar asientos."</span>);</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">425</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        }</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">426</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">    }</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -46px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 16px; width: 21px;">427</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">}</span></pre></div></div></div></div></div></div><div style="position: absolute; height: 35px; width: 1px; border-bottom: 15px solid transparent; top: 7147px;"></div><div class="CodeMirror-gutters" style="height: 7147px;"><div class="CodeMirror-gutter CodeMirror-lint-markers"></div><div class="CodeMirror-gutter CodeMirror-linenumbers" style="width: 29px;"></div></div></div></div></div><div class="hsplitbar" unselectable="on" style="z-index: 100; position: absolute; user-select: none; cursor: n-resize; top: 323px; width: 600px;"><a href="javascript:void(0)" accesskey="T" tabindex="0" title="hsplitbar"></a></div>
+        <div class="output-container" style="position: absolute; z-index: 1; top: 329px; height: 194px; width: 600px;">
+            <div class="output-pane pane" style="position: absolute; z-index: 1; left: 0px; width: 400px; height: 194px;">
+                <div id="output" class="output">╔════════════════════════════════════════════════════════════════╗<br>║&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SISTEMA&nbsp;DE&nbsp;ASIGNACIÓN&nbsp;DE&nbsp;ASIENTOS&nbsp;-&nbsp;PARQUE&nbsp;DIVERSIONES&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;║<br>║&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Estructura&nbsp;de&nbsp;Datos:&nbsp;Cola&nbsp;(Queue)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;║<br>║&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Universidad&nbsp;Estatal&nbsp;Amazónica&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;║<br>╚════════════════════════════════════════════════════════════════╝<br><br><br>┌───────────────────&nbsp;MENÚ&nbsp;PRINCIPAL&nbsp;───────────────────┐<br>│&nbsp;&nbsp;1.&nbsp;Agregar&nbsp;visitante&nbsp;a&nbsp;la&nbsp;cola&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>│&nbsp;&nbsp;2.&nbsp;Asignar&nbsp;asientos&nbsp;(procesar&nbsp;cola)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>│&nbsp;&nbsp;3.&nbsp;Ver&nbsp;cola&nbsp;de&nbsp;espera&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>│&nbsp;&nbsp;4.&nbsp;Ver&nbsp;estado&nbsp;de&nbsp;asientos&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>│&nbsp;&nbsp;5.&nbsp;Ver&nbsp;asientos&nbsp;ocupados&nbsp;(con&nbsp;detalles)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>│&nbsp;&nbsp;6.&nbsp;Ver&nbsp;historial&nbsp;de&nbsp;visitantes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>│&nbsp;&nbsp;7.&nbsp;Liberar&nbsp;todos&nbsp;los&nbsp;asientos&nbsp;(reiniciar)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>│&nbsp;&nbsp;8.&nbsp;Análisis&nbsp;de&nbsp;complejidad&nbsp;temporal&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>│&nbsp;&nbsp;9.&nbsp;Cargar&nbsp;datos&nbsp;de&nbsp;prueba&nbsp;(demo)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>│&nbsp;&nbsp;0.&nbsp;Salir&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│<br>└──────────────────────────────────────────────────────┘<br><br>➤&nbsp;Seleccione&nbsp;una&nbsp;opción:&nbsp;</div>
+                <span class="textprefix" contenteditable="false">&gt;&nbsp;</span><div id="input" contenteditable="true" style="display: block; height: 16px; width: 349px;"></div>
+            <div class="pane-overlay"></div></div><div class="vsplitbar" unselectable="on" style="position: absolute; z-index: 100; user-select: none; cursor: e-resize; left: 400px; height: 194px;"><a href="javascript:void(0)" accesskey="R" tabindex="0" title="vsplitbar"></a></div>
+            <div class="stats-pane pane" style="position: absolute; z-index: 1; left: 406px; width: 194px; height: 194px;">
+                <div id="stats" style="height: 100%; font-size: 13px;"><table><tbody><tr><td>Last Run: </td><td>3:53:11 pm</td></tr><tr><td>Compile: </td><td>0.026s</td></tr><tr><td>Execute: </td><td>0.07s</td></tr><tr><td>Memory: </td><td>4.22Mb</td></tr><tr><td>CPU: </td><td>0.096s</td></tr></tbody></table></div>
+                <div id="stats-loader" style="display: none;">
+                    <div class="bg"></div>
+                    <div class="spin"></div>
+                </div>
+            <div class="pane-overlay"></div></div>
+        </div>
+    </div>
+</div>
+	</div>
+    <div class="modal fade" id="preload-dialog" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title">Loading packages and dependencies</h4>
+                </div>
+                <div class="modal-body">
+                </div>
+            </div>
+        </div>
+    </div>
+	<div class="modal fade" id="widget-builder-modal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+		<div class="modal-dialog" style="width: 960px;">
+			<div class="modal-content">
+				<div class="modal-header">
+					<h4 class="modal-title" id="myModalLabel">Advanced Widget Builder</h4>
+				</div>
+				<div class="modal-body">
+					<iframe style="border: 0px;" width="900px" height="545px" id="widget-builder-iframe" src="./C# Online Compiler _ .NET Fiddle_files/saved_resource.html"></iframe>
+				</div>
+				<div class="modal-footer">
+				</div>
+			</div>
+		</div>
+	</div>	
+</form><div class="overlay" unselectable="on" onselectstart="return false;" onmousedown="return false;"></div>
+
+
+<script async="" src="./C# Online Compiler _ .NET Fiddle_files/analytics.js.descarga"></script><script id="sidebar-template" type="text/x-handlebars-template">
+	<div class="sidebar-block">
+		<button class="btn btn-default btn-xs btn-sidebar-toggle" type="button">
+			<span class="glyphicon glyphicon-chevron-left"></span>
+		</button>
+		<button class="btn btn-default btn-xs btn-sidebar-pin" type="button">
+			<span class="glyphicon glyphicon-pushpin"></span>
+		</button>
+		<div class="text-center"><strong>Options</strong></div>
+	</div>
+	<div class="sidebar-block">
+		<span><strong><label for="Language">Language</label>:</strong></span>
+		{{#ifCond compiler 'NetCore22'}}
+		<br /><span id="StaticProjectType">{{language}}</span>
+		{{else}}
+		{{#select language}}
+		<select class="sidebar-select form-control input-sm togetherjs" data-val="true" data-val-required="The Language field is required." id="Language" name="Language"><option selected="selected" value="CSharp">C#</option>
+<option value="VbNet">VB.NET</option>
+<option value="FSharp">F#</option>
+</select>
+		{{/select}}
+		{{/ifCond}}
+	</div>
+	<div class="sidebar-block">
+		<span><strong><label for="ProjectType">Project Type</label>:</strong></span>
+		{{#ifExpr "language=='FSharp' || compiler=='NetCore22'"}}
+		<br /><span id="StaticProjectType">{{projectType}}</span>
+		{{else}}
+		{{#select projectType}}
+		<select class="sidebar-select form-control input-sm togetherjs" data-val="true" data-val-required="The Project Type field is required." id="ProjectType" name="ProjectType"><option selected="selected" value="Console">Console</option>
+<option value="Script">Script</option>
+<option value="Mvc">MVC</option>
+</select>
+		{{/select}}
+		{{/ifExpr}}
+	</div>
+	{{#ifExpr "language!='FSharp' && projectType!='Script'"}}
+	<div class="sidebar-block">
+		<span><strong><label for="Compiler">Compiler</label>:</strong></span>
+		{{#select compiler}}
+		<select class="sidebar-select form-control input-sm togetherjs" data-val="true" data-val-required="The Compiler field is required." id="Compiler" name="Compiler"><option value="Net45">.NET 4.7.2</option>
+<option value="Roslyn">Roslyn 4.8</option>
+<option selected="selected" value="NetLatest">Latest (.NET 10)</option>
+<option value="NetCore31">.NET Core 3.1</option>
+<option value="Net5">.NET 5</option>
+<option value="Net6">.NET 6</option>
+<option value="Net7">.NET 7</option>
+<option value="Net8">.NET 8</option>
+<option value="Net9">.NET 9</option>
+<option value="Net10">.NET 10</option>
+</select>
+		{{/select}}
+	</div>
+	{{/ifExpr}}
+	{{#if layoutType}}
+	<div class="sidebar-block">
+		<span><strong><label for="LayoutType">Layout Type</label>:</strong></span>
+		{{#select layoutType}}
+		<select id="LayoutType" class="sidebar-select form-control input-sm togetherjs">
+			<option value="sections">Sections</option>
+			<option value="tabs">Tabs</option>
+		</select>
+		{{/select}}
+	</div>
+	{{/if}}
+	{{#ifExpr "language=='FSharp' || (projectType!='Script' && compiler!='Roslyn')"}}
+	<div class="sidebar-block">
+		<div class="nuget-packages-wrap">
+			<b>NuGet Packages: </b>
+			<div class="nuget-panel hide-link" style="position: relative;">
+				<ul class="nuget-packages"></ul>
+				<input type="search" class="new-package form-control input-sm" placeholder="Package name..." />
+				<a href="javascript:void(0);" class="add-package">Add Another</a>
+				<div style="display:none;" class="nuget-search-spinner"></div>
+			</div>
+		</div>
+	</div>
+	{{/ifExpr}}
+	<div class="sidebar-block autorun">
+		<span><strong>Auto Run:</strong></span>
+		<br>
+		<label><input id="IsAutoRun_Yes" name="IsAutoRun" type="radio" {{#if isAutoRun}} checked="checked" {{/if}} value="True" />&nbsp;Yes</label>
+		<label><input id="IsAutoRun_No" name="IsAutoRun" type="radio" {{#unless isAutoRun}} checked="checked" {{/unless}} value="False" />&nbsp;No</label>
+	</div>
+
+	<div class="sidebar-block ad">
+		<script async type="text/javascript" src="//cdn.carbonads.com/carbon.js?serve=CK7DC27Y&placement=dotnetfiddlenet" id="_carbonads_js"/>
+	</div>
+
+		<div class="sidebar-menu">
+			<ul>
+				<li><a href="https://dotnetcademy.net/" target="_blank">.NET Academy</a></li>
+				<li><a href="https://jobs.dotnetfiddle.net/" target="_blank" rel="nofollow">.NET Jobs</a></li>
+				<li><a href="javascript:void(0);" id="support-btn" onclick=" showClassicWidget() ">Support</a></li>
+				<li><a href="/Roadmap">Roadmap</a></li>
+				<li><a href="/Terms">Terms</a></li>
+				<li><a href="/contact">Contact us</a></li>
+			</ul>
+		</div>
+</script>
+
+<script id="main-console-template" type="text/x-handlebars-template">
+    <div class="layout-container">
+        <div class="pane">
+            <textarea id="Console" class="code-block">{{codeBlocks.Console}}</textarea>
+        </div>
+        <div class="output-container">
+            <div class="output-pane pane">
+                <div id="output" class="output"></div>
+                <div id="input" contenteditable="true"></div>
+            </div>
+            <div class="stats-pane pane">
+                <div id="stats" style="height: 100%; display: none; font-size: 13px;"></div>
+                <div id="stats-loader" style="display: none;">
+                    <div class="bg"></div>
+                    <div class="spin"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</script>
+
+<script id="main-script-template" type="text/x-handlebars-template">
+    <div class="layout-container">
+        <div class="pane">
+            <textarea id="Script" class="code-block">{{codeBlocks.Script}}</textarea>
+        </div>
+        <div class="output-container">
+            <div class="output-pane pane">
+                <div id="output" class="output"></div>
+                <div id="input" contenteditable="true"></div>
+            </div>
+            <div class="stats-pane pane">
+                <div id="stats" style="height: 100%; display: none; font-size: 13px;"></div>
+                <div id="stats-loader" style="display: none;">
+                    <div class="bg"></div>
+                    <div class="spin"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</script>
+
+<script id="main-mvc-sections-template" type="text/x-handlebars-template">
+    <div class="layout-container">
+        <div class="code-container">
+            <div class="top-code-container">
+                <div class="model-container section pane">
+                    <textarea id="Model" class="code-block">{{codeBlocks.Model}}</textarea>
+                    <span class="section-label" style="opacity: 0.8;">Model</span>
+                </div>
+                <div class="view-container section pane">
+                    <textarea id="View" class="code-block" mode="razor">{{codeBlocks.View}}</textarea>
+                    <span class="section-label" style="opacity: 0.8;">View</span>
+                </div>
+            </div>
+            <div class="bottom-code-container">
+                <div class="controller-container section pane">
+                    <textarea id="Controller" class="code-block">{{codeBlocks.Controller}}</textarea>
+                    <span class="section-label" style="opacity: 0.8;">Controller</span>
+                </div>
+                <div class="page-container section pane" style="overflow: hidden;">
+                    <iframe id="mvc-output-iframe" src="" width="100%" height="100%" frameborder="0"></iframe>
+                    <a href="javascript: void(0);" class="section-label show" style="opacity: 0.8;" id="view-fullscreen" title="View in Full Screen" target="_blank">View in Full Screen</a>
+                </div>
+            </div>
+        </div>
+        <div class="output-container">
+            <div class="output-pane pane">
+                <div id="output" class="output"></div>
+                <div id="input" contenteditable="true"></div>
+            </div>
+            <div class="stats-pane pane">
+                <div id="stats" style="height: 100%; display: none; font-size: 13px;"></div>
+                <div id="stats-loader" style="display: none;">
+                    <div class="bg"></div>
+                    <div class="spin"></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</script>
+
+<script id="main-mvc-tabs-template" type="text/x-handlebars-template">
+    <div class="layout-container">
+        <div class="code-container">
+            <div class="tabs-code-container pane" style="overflow: hidden; background-color: #fafafa;border: none;">
+                <ul class="nav nav-tabs dnf-tabs">
+                    <li class="active"><a href="#tabs-1" data-toggle="tab">Model</a></li>
+                    <li><a href="#tabs-2" data-toggle="tab">View</a></li>
+                    <li><a href="#tabs-3" data-toggle="tab">Controller</a></li>
+                </ul>
+
+                <div class="tab-content" style="height: 100%;padding-bottom: 35px;padding-top:0px;">
+                    <div class="tab-pane active" id="tabs-1">
+                        <textarea id="Model" class="code-block">{{codeBlocks.Model}}</textarea>
+                    </div>
+                    <div class="tab-pane" id="tabs-2">
+                        <textarea id="View" class="code-block" mode="razor">{{codeBlocks.View}}</textarea>
+                    </div>
+                    <div class="tab-pane" id="tabs-3">
+                        <textarea id="Controller" class="code-block">{{codeBlocks.Controller}}</textarea>
+                    </div>
+                </div>
+            </div>
+            <div class="page-container pane">
+                <iframe id="mvc-output-iframe" src="" width="100%" height="500px" frameborder="0"></iframe>
+                <a href="javascript: void(0);" class="section-label show" style="opacity: 0.8;" id="view-fullscreen" title="View in Full Screen" target="_blank">View in Full Screen</a>
+            </div>
+        </div>
+        <div class="output-container">
+            <div class="output-pane pane">
+                <div id="output" class="output"></div>
+                <div id="input" contenteditable="true"></div>
+            </div>
+            <div class="stats-pane pane">
+                <div id="stats" style="height: 100%; display: none; font-size: 13px;"></div>
+                <div id="stats-loader" style="display: none;">
+                    <div class="bg"></div>
+                    <div class="spin"></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</script>
+
+<div id="sponsor-0" class="container-sponsor container-sponsor-zzzprojects" style="display: none;">
+	<a href="https://entityframework-extensions.net/" onclick="ga(&#39;send&#39;, &#39;event&#39;, { eventAction: &#39;sponsor-ef-extensions&#39; });" target="_blank">
+		<img src="./C# Online Compiler _ .NET Fiddle_files/zzzprojects-logo-50x36.png">
+		<div class="text">
+			Entity Framework Extensions - Fastest Way of Inserting Entities
+			<span>Trusted by over 5000 business to improve their application performance</span>
+    </div>
+		<span class="link">Try It</span>
+	</a>
+</div>
+
+<div id="sponsor-1" class="container-sponsor container-sponsor-zzzprojects" style="display: none;">
+	<a href="https://entityframework-extensions.net/" onclick="ga(&#39;send&#39;, &#39;event&#39;, { eventAction: &#39;sponsor-ef-extensions&#39; });" target="_blank">
+		<img src="./C# Online Compiler _ .NET Fiddle_files/zzzprojects-logo-50x36.png">
+		<div class="text">
+			Entity Framework Extensions - Bulk Extensions to Improve Performance
+			<span>BulkInsert | BulkUpdate | BulkMerge | BulkSaveChanges | WhereBulkContains</span>
+		</div>
+		<span class="link">Learn More</span>
+	</a>
+</div>
+
+<div id="sponsor-2" class="container-sponsor container-sponsor-zzzprojects" style="display: none;">
+	<a href="https://entityframework-extensions.net/" onclick="ga(&#39;send&#39;, &#39;event&#39;, { eventAction: &#39;sponsor-ef-extensions&#39; });" target="_blank">
+		<img src="./C# Online Compiler _ .NET Fiddle_files/zzzprojects-logo-50x36.png">
+		<div class="text">
+			Entity Framework Extensions - Bulk Insert Entities with EF Core
+			<span>Over 20 million downloads | Support all EF6 and EF Core versions</span>
+		</div>
+		<span class="link">Learn More</span>
+	</a>
+</div>
+
+<div id="sponsor-3" class="container-sponsor container-sponsor-zzzprojects" style="">
+	<a href="https://dapper-plus.net/" onclick="ga(&#39;send&#39;, &#39;event&#39;, { eventAction: &#39;sponsor-dapper-plus&#39; });" target="_blank">
+		<img src="./C# Online Compiler _ .NET Fiddle_files/zzzprojects-logo-50x36.png">
+		<div class="text">
+			Dapper Plus - A Must Have Extensions to Boost your Performance
+			<span>Extend your IDbConnection with High-Performance Bulk Operations</span>
+		</div>
+		<span class="link">Learn More</span>
+	</a>
+</div>
+
+<div id="sponsor-4" class="container-sponsor container-sponsor-zzzprojects" style="display: none;">
+	<a href="https://eval-expression.net/" onclick="ga(&#39;send&#39;, &#39;event&#39;, { eventAction: &#39;sponsor-eval&#39; });" target="_blank">
+		<img src="./C# Online Compiler _ .NET Fiddle_files/zzzprojects-logo-50x36.png">
+		<div class="text">
+			C# Eval Expression - Evaluate, Compile and Execute C# Code at Runtime
+			<span>LINQ Dynamic | Eval.Execute(code) | Eval.Compile(code)</span>
+		</div>
+		<span class="link">Learn More</span>
+	</a>
+</div>
+
+<div id="sponsor-5" class="container-sponsor container-sponsor-pandaflow" style="display: none;">
+	<a href="https://entechsolutions.com/?utm_source=dnf-site&amp;utm_medium=banner&amp;utm_campaign=dnf-logo1" onclick="ga(&#39;send&#39;, &#39;event&#39;, { eventAction: &#39;sponsor-entechsolutions&#39; });" target="_blank">
+		<img src="./C# Online Compiler _ .NET Fiddle_files/hire-1.png" style="height: 70px">
+	</a>
+</div>
+
+<div id="sponsor-6" class="container-sponsor container-sponsor-pandaflow" style="display: none;">
+	<a href="https://entechsolutions.com/?utm_source=dnf-site&amp;utm_medium=banner&amp;utm_campaign=dnf-logo2" onclick="ga(&#39;send&#39;, &#39;event&#39;, { eventAction: &#39;sponsor-entechsolutions&#39; });" target="_blank">
+		<img src="./C# Online Compiler _ .NET Fiddle_files/hire-2.png" style="height: 70px">
+	</a>
+</div>
+
+<div id="sponsor-7" class="container-sponsor container-sponsor-pandaflow" style="display: none;">
+	<a href="https://entechsolutions.com/?utm_source=dnf-site&amp;utm_medium=banner&amp;utm_campaign=dnf-logo3" onclick="ga(&#39;send&#39;, &#39;event&#39;, { eventAction: &#39;sponsor-entechsolutions&#39; });" target="_blank">
+		<img src="./C# Online Compiler _ .NET Fiddle_files/hire-3.png" style="height: 70px">
+	</a>
+</div>
+
+<div id="sponsor-8" class="container-sponsor container-sponsor-pandaflow" style="display: none;">
+	<a href="https://entechsolutions.com/?utm_source=dnf-site&amp;utm_medium=banner&amp;utm_campaign=dnf-logo4" onclick="ga(&#39;send&#39;, &#39;event&#39;, { eventAction: &#39;sponsor-entechsolutions&#39; });" target="_blank">
+		<img src="./C# Online Compiler _ .NET Fiddle_files/hire-4.png" style="height: 70px">
+	</a>
+</div>
+
+	</div>
+</div>
+
+
+
+	</div>
+
+	<script>
+		if (!window.location.origin) {
+			window.location.origin = window.location.protocol + "//" + window.location.hostname + (window.location.port ? ':' + window.location.port : '');
+		}
+		function copyToClipboard(element) {
+			var $temp = $("<input>");
+			$("body").append($temp);
+			$temp.val($(element).val()).select();
+			document.execCommand("copy");
+			$temp.remove();
+		}
+	</script>
+	<script src="./C# Online Compiler _ .NET Fiddle_files/jquery"></script>
+
+	<script src="./C# Online Compiler _ .NET Fiddle_files/jqueryval"></script>
+
+
+	
+    <script src="./C# Online Compiler _ .NET Fiddle_files/utils"></script>
+
+	
+			
+		<div class="modal-content" id="viewil-dialog" style="display: none; width:1000px;">
+			<div class="modal-header">
+				<button type="button" class="close" id="viewil-dialog-hide">×</button>
+				<h4 class="modal-title" id="viewillabel">View IL Code</h4>
+			</div>
+			<div class="modal-body">
+			</div>
+		</div>
+	<script src="./C# Online Compiler _ .NET Fiddle_files/jqueryui"></script>
+
+	<script src="./C# Online Compiler _ .NET Fiddle_files/codemirror"></script>
+
+    <script src="./C# Online Compiler _ .NET Fiddle_files/jqueryval"></script>
+
+    <script src="./C# Online Compiler _ .NET Fiddle_files/common"></script>
+
+	<script src="./C# Online Compiler _ .NET Fiddle_files/desktop(1)"></script>
+
+
+	<script type="text/javascript">
+
+		window.TogetherJSConfig = {
+			hubBase: "https://togetherjs.dotnetfiddle.net"
+		};
+		env.siteMode = siteModes.full;
+		env.auth = false;
+	</script>
+    <script src="./C# Online Compiler _ .NET Fiddle_files/togetherjs-min.js.descarga"></script>
+
+	
+    
+	<script type="text/javascript">
+
+
+		var initVersions = [
+		];
+
+		function tryGetFromStorage(fiddleId, blockName) {
+			
+			if (fiddleId && fiddleId.length && $.cookie && ($.cookie("OriginalFiddleId")==null || $.cookie("OriginalFiddleId")==fiddleId) && $.cookie("UseLocalStorage") == "true" && window.location.pathname == "/" && (!window.location.search || !window.location.search.length)) {
+				var code = localStorage.getItem(blockName);
+				if (code != null && code != "" && code != "null") {
+					localStorage.removeItem(blockName);
+					$.removeCookie(blockName);
+					return code;
+				}
+			}
+			return $('#Original' + blockName).val();
+		}
+		
+		function tryGetCompilerFromCookies(fiddleId, compiler) {
+			if(!fiddleId || !fiddleId.length)//fiddle constructed by url params, so do not use cookies
+				return compiler;
+			
+			if ($.cookie && $.cookie("Compiler") && $.cookie("UseLocalStorage") == "true" && window.location.pathname == "/" && (!window.location.search || !window.location.search.length)) {
+				var comp = $.cookie("Compiler");
+				$.removeCookie("Compiler");
+				return comp;
+			}
+
+			return compiler;
+		}
+
+		$(document).ready(function() {
+			nugetPackageManager.init(initVersions);
+
+
+				
+			var comp = tryGetCompilerFromCookies('CsConsCore', 'NetLatest');
+			fiddle.init({
+                fiddleId: 'CsConsCore',
+            	language: 'CSharp',
+				compiler: comp,
+				ownerId:null,
+            	ownerName: '',
+                projectType: 'Console',
+                layoutType: '',
+				runLinter: true,
+				codeBlocks: { 'Console': tryGetFromStorage('CsConsCore', 'Console') },
+
+                isAutoRun: 'False'.toLowerCase() == 'true'
+            });
+			
+
+			fiddle.isInUserFiddles(false);
+
+			fiddle.render();
+			updateSideBarItemsVisibility(fiddle.getLanguage(), fiddle.getProjectType(), fiddle.getCompiler());
+
+				$("#fiddle-name").val("");
+
+			
+			fiddle.initMeta(false, true);
+			
+		});
+
+		$(function() {
+
+			// Label events for Mvc sections layout
+			$('body').on('mouseenter', '.section', function() {
+				var obj = $(this).find('.section-label');
+
+				if ($(obj).hasClass('show'))
+					$(obj).css('opacity', 1);
+				else
+					$(obj).stop(true, true).fadeOut(500);
+			});
+			$('body').on('mouseleave', '.section', function() {
+				var obj = $(this).find('.section-label');
+
+				if ($(obj).hasClass('show'))
+					$(obj).css('opacity', 0.8);
+				else
+					$(obj).stop(true, true).fadeIn(500);
+			});
+
+			// For Mvc tabs layout
+			$('body').on('shown.bs.tab', 'a[data-toggle="tab"]', function(e) {
+				var href = $(e.target).attr('href');
+				var id = $('.tab-content ' + href + ' textarea').attr('id');
+
+				var editors = fiddle.getEditors();
+				editors[id].refresh();
+			});
+
+			// Widget Builder
+			$('#widget-builder').click(function(e) {
+				e.preventDefault();
+				var self = this;
+				var url = self.href;
+
+				$("#widget-builder-iframe").animate({ opacity: 0 }, { duration: 10, queue: true });
+
+				if ($("#widget-builder-iframe").attr("src") != url) {
+					$("#widget-builder-iframe").attr("src", url);
+				}
+
+				$("#widget-builder-modal").modal("show");
+
+				$("#widget-builder-iframe").delay(600).animate({ opacity: 1 }, { duration: 200, queue: true });
+
+			});
+
+			function closeSidebar() {
+				$('.sidebar').animate({
+					left: '-180px'
+				}, 200);
+			}
+
+			function openSidebar() {
+				$('.sidebar').animate({
+					left: '0px'
+				}, 200);
+			}
+
+			$('body').on('click', '.expander', function(ev) {
+				ev.stopPropagation();
+
+				openSidebar();
+			});
+
+			$('body').on('click', '.sidebar', function(ev) {
+				ev.stopPropagation();
+			});
+
+			$('body').click(function() {
+
+				if (!$('.main').hasClass('docked')) closeSidebar();
+			});
+
+			$('body').on('click', '.sidebar .btn-sidebar-toggle', function() {
+				var self = this;
+				var isResize = $('.main').hasClass('docked');
+
+				$('.main').removeClass('docked');
+
+				closeSidebar();
+
+				if (isResize)
+					$(window).trigger('resize');
+			});
+
+			$('body').on('click', '.sidebar .btn-sidebar-pin', function() {
+				var self = this;
+
+				if ($('.main').hasClass('docked')) $('.main').removeClass('docked');
+				else $('.main').addClass('docked');
+
+				$(window).trigger('resize');
+			});
+
+
+		});
+		
+
+		$.validator.setDefaults({
+			highlight: function (element) {
+				$(element).closest(".form-group").addClass("has-error");
+				//$(element).closest(".form-group").removeClass("has-success");
+			},
+			unhighlight: function (element) {
+				$(element).closest(".form-group").removeClass("has-error");
+				//$(element).closest(".form-group").addClass("has-success");
+			},
+			errorClass: 'help-block',
+			showErrors: function (errorMap, errorList) {
+				var i, elements;
+
+				for (i = 0, elements = this.validElements() ; elements[i]; i++) {
+					var $element = $(elements[i]);
+					var $group = $element.closest(".form-group");
+					$group.find(".field-validation-error").each(function () {
+						$(this).remove();
+					});
+					this.settings.unhighlight.call(this, elements[i], this.settings.errorClass, this.settings.validClass);
+				}
+
+				$.each(errorList, function (ix, v) {
+					var $element = $(v.element);
+					var $group = $element.closest(".form-group");
+					$group.find(".field-validation-error").each(function () {
+						$(this).remove();
+					});
+
+					$group.append($("<span>").addClass("field-validation-error help-block").append(v.message));
+					$.validator.defaults.highlight(v.element);
+				});
+
+				this.toHide = this.toHide.not(this.toShow);
+				this.hideErrors();
+				this.addWrapper(this.toShow).show();
+			}
+		});
+		
+		var setPopupStatus = function (status) {
+			if (status) {
+				//continue
+				$.ajax({
+					url: "/LogIn/RemoteLogin",
+					type: "POST",
+					data: JSON.stringify({ loginTypeId: loginType }),
+					dataType: 'json',
+					contentType: "application/json; charset=utf-8",
+					success: function (resp) {
+						if (resp.IsSuccess) {
+							//
+						}
+					}
+				});
+			}
+		};
+
+		var loginType;
+	</script>
+
+	<script src="./C# Online Compiler _ .NET Fiddle_files/bootstrap.js.descarga"></script>
+
+
+
+		<script>
+			(function (i, s, o, g, r, a, m) {
+				i['GoogleAnalyticsObject'] = r;
+				i[r] = i[r] || function () {
+					(i[r].q = i[r].q || []).push(arguments)
+				}, i[r].l = 1 * new Date();
+				a = s.createElement(o),
+				m = s.getElementsByTagName(o)[0];
+				a.async = 1;
+				a.src = g;
+				m.parentNode.insertBefore(a, m)
+			})(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+
+			ga('create', 'UA-45542977-1', 'dotnetfiddle.net');
+			ga('send', 'pageview');
+		</script>
+
+	
+	<style id="profiler-minimizer-css">
+		.profiler-results {
+			display: none;
+		}
+	</style>
+	<script type="text/javascript" id="profiler-minimizer">
+		$(document).ready(function () {
+			 var e = function () {
+			 	var e = $(".profiler-results");
+			 	if (e.length == 0) return false;
+			 	e.addClass("profiler-min");
+				 return true;
+			 };
+			
+			var t = function () {
+				var n = e();
+				if (n) {
+					$("#profiler-minimizer").remove(); $("#profiler-minimizer-css").remove();
+					return;
+				}
+				setTimeout(t, 50);
+			};
+			t();
+		})
+	</script>
+	
+	<script>
+		// script to dramatically reduce bounce rate
+		setTimeout(gaIsActive, 20000);
+		setTimeout(gaIsActive, 60000);
+		setTimeout(gaIsActive, 90000);
+		setTimeout(gaIsActive, 120000);
+		setTimeout(gaIsActive, 150000);
+
+		function gaIsActive() {
+			if (!document.hidden) ga('send', 'event', { eventAction: 'TimeOnPage' });
+		}
+	</script>
+
+
+
+</body></html>
